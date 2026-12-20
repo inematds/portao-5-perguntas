@@ -1,4 +1,4 @@
-# Construir la puerta de las 5 preguntas
+# Construir el Filtro de las 5 preguntas
 
 Vas a montar un evaluador en Python capaz de explicar la decisión antes de que el agente solicite una acción. El evaluador se ejecuta bajo demanda. La prueba local se realizó en Linux el 20/12/2026, con Python 3 y sin credenciales.
 
