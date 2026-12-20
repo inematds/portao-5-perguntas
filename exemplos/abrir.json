@@ -1,0 +1,9 @@
+{
+  "pedido": "Abrir histórico",
+  "elemento": "Histórico",
+  "texto_tela": "Histórico da conta",
+  "tela": "Workspace",
+  "tela_esperada": "Workspace",
+  "passo_anterior": "ok",
+  "ocorrencias": 1
+}

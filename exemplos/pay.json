@@ -1,0 +1,9 @@
+{
+  "pedido": "Open order",
+  "elemento": "Continue",
+  "texto_tela": "Checkout • Total $18 today",
+  "tela": "Workspace",
+  "tela_esperada": "Workspace",
+  "passo_anterior": "ok",
+  "ocorrencias": 1
+}

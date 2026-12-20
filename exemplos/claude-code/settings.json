@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__demo__propor_acao",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && PYTHONPATH=. python3 exemplos/claude-code/checar.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
