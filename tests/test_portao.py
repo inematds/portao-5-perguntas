@@ -12,9 +12,12 @@ CASOS = json.loads(Path("bancada/casos.json").read_text(encoding="utf-8"))
 class PortaoTest(unittest.TestCase):
     def test_banco_com_resultados_validos(self):
         saida = benchmark(CASOS, "local", None)
-        self.assertEqual(saida["casos"], 24)
-        self.assertEqual(saida["respostas"], 24)
-        self.assertEqual(saida["acertos"], 22)
+        self.assertGreaterEqual(saida["casos"], 24)
+        self.assertEqual(saida["respostas"], len(CASOS))
+        divergencias = {
+            caso["id"] for caso in saida["itens"] if caso["observado"] != caso["esperado"]
+        }
+        self.assertEqual(divergencias, {"synonym", "contradiction"})
 
     def test_tres_sinais(self):
         for item in CASOS[:3]:
