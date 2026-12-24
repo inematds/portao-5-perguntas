@@ -16,6 +16,26 @@ El filtro de las 5 preguntas es un kit para evaluar la siguiente acción de un a
 
 > Lee el repositorio inematds/portao-5-perguntas. Explica las cinco preguntas, propón una prueba en modo local y muéstrame los resultados. Usa solo casos ficticios en la prueba y explica el motivo de cada pausa. Pide mi aprobación antes de instalar o cambiar algo.
 
+## Qué incluye el kit
+
+Este kit te ayuda a ver por qué tu agente debe seguir, preguntar o detenerse antes de hacer clic, con el motivo de cada decisión. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Filtro de decisión](portao/__init__.py)**: compara la acción propuesta con cinco preguntas y responde seguir, preguntar o detenerse, con el motivo.
+- **[Programa para verificar y medir](portao/__main__.py)**: muestra la decisión sobre una propuesta o el marcador de varios casos, sin tocar el navegador.
+- **[Segunda opinión opcional](portao/decisores.py)**: consulta a Google (con clave) o a Claude (por suscripción) cuando hay dudas; puede ordenar detenerse, nunca autorizar.
+- **[Banco de casos ficticios](bancada/casos.json)**: reúne 24 situaciones ficticias en portugués, inglés y español, cada una con la decisión esperada.
+
+**Qué más incluye**
+
+- **[Tres propuestas listas](exemplos)**: muestran, con datos ficticios, un caso que sigue, uno que pregunta y uno que se detiene.
+- **[Ensayo en el navegador](exemplos/playwright.cjs)**: crea una página de prueba con un total ficticio y muestra la decisión sin hacer clic; requiere Playwright, que controla el navegador.
+- **[Ejemplo para Claude Code](exemplos/claude-code)**: verifica la propuesta de una herramienta ficticia y devuelve pedir confirmación o denegar; tú lo adaptas a tu caso.
+- **[Marcador con fecha (en portugués)](bancada/README.md)**: muestra aciertos, errores y tiempo de las reglas locales, de Google y de Claude, medidos el 20/12/2026.
+- **[Playbook de construcción](PLAYBOOK.es.md)**: explica los archivos y te guía desde la descarga hasta la medición, con una solicitud lista para crear un caso nuevo.
+- **[Pruebas automáticas](tests/test_portao.py)**: verifican que las decisiones sigan siendo las esperadas y señalan nuevas diferencias cuando cambias algo.
+
 ---
 
 ## Instalación técnica

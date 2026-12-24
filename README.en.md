@@ -16,6 +16,26 @@ The Five-Question Gate is a kit for evaluating an agent’s next action before i
 
 > Read the inematds/portao-5-perguntas repository. Explain the five questions, propose a local trial, and show me the scorecard. Use only fictional cases in the trial and explain why each action was paused. Ask for my approval before installing or changing anything.
 
+## What’s in the kit
+
+This kit helps you see why your agent should proceed, ask, or stop before it clicks, with the reason behind each decision. Here’s what you get:
+
+**The main pieces**
+
+- **[Decision gate](portao/__init__.py)**: compares the proposed action against five questions and answers proceed, ask, or stop, with the reason.
+- **[Check-and-measure program](portao/__main__.py)**: shows the verdict for one proposed action or the scoreboard for several cases, without touching the browser.
+- **[Optional second opinion](portao/decisores.py)**: consults Google (with an API key) or Claude (with a subscription) when there's doubt; it can tell the agent to stop, but never clear an action.
+- **[Bank of made-up cases](bancada/casos.json)**: brings together 24 fictional scenarios in Portuguese, English, and Spanish, each with its expected verdict.
+
+**What's included**
+
+- **[Three ready-made proposed actions](exemplos)**: show, with fictional data, one case that proceeds, one that asks, and one that stops.
+- **[Browser rehearsal](exemplos/playwright.cjs)**: creates a test page with a fictional total and shows the verdict without clicking; it requires Playwright, which controls the browser.
+- **[Example for Claude Code](exemplos/claude-code)**: checks a proposed action from a fictional tool and returns ask for confirmation or deny; you adapt it to your own case.
+- **[Dated scoreboard (in Portuguese)](bancada/README.md)**: shows hits, misses, and timing for the local rules, Google, and Claude, measured on December 20, 2026.
+- **[Build playbook](PLAYBOOK.en.md)**: explains the files and walks you from download to measurement, with a ready-made prompt for creating a new case.
+- **[Automated tests](tests/test_portao.py)**: check that the verdicts still come out as expected and flag new differences when you change something.
+
 ---
 
 ## Installation

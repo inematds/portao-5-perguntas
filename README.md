@@ -16,6 +16,26 @@ O Portão das 5 perguntas é um kit para avaliar a próxima ação de um agente,
 
 > Leia o repositório inematds/portao-5-perguntas. Explique as cinco perguntas, proponha um ensaio em modo local e me mostre o placar. Use somente casos fictícios no ensaio e apresente o motivo de cada pausa. Peça meu sim antes de instalar ou alterar algo.
 
+## O que vem no kit
+
+Este kit serve para você ver por que seu agente deve seguir, perguntar ou parar antes do clique, com o motivo de cada decisão. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Portão de decisão](portao/__init__.py)**: compara a ação proposta com cinco perguntas e responde segue, pergunta ou para, com o motivo.
+- **[Programa de conferir e medir](portao/__main__.py)**: mostra a decisão de uma proposta ou o placar de vários casos, sem tocar no navegador.
+- **[Segunda opinião opcional](portao/decisores.py)**: consulta o Google (com chave) ou o Claude (por assinatura) quando há dúvida; pode mandar parar, nunca liberar.
+- **[Banco de casos inventados](bancada/casos.json)**: reúne 24 situações fictícias em português, inglês e espanhol, cada uma com a decisão esperada.
+
+**O que vem junto**
+
+- **[Três propostas prontas](exemplos)**: mostram, com dados fictícios, um caso que segue, um que pergunta e um que para.
+- **[Ensaio no navegador](exemplos/playwright.cjs)**: cria uma página de teste com total fictício e mostra a decisão sem clicar; pede o Playwright, que controla o navegador.
+- **[Exemplo para o Claude Code](exemplos/claude-code)**: confere a proposta de uma ferramenta fictícia e devolve pedir confirmação ou negar; você adapta ao seu caso.
+- **[Placar datado](bancada/README.md)**: mostra acertos, erros e tempo das regras locais, do Google e do Claude, medidos em 20/12/2026.
+- **[Playbook de construção](PLAYBOOK.md)**: explica os arquivos e guia você do download à medição, com um pedido pronto para criar um caso novo.
+- **[Testes automáticos](tests/test_portao.py)**: conferem se as decisões continuam como esperado e apontam novas diferenças quando você muda algo.
+
 ---
 
 ## Instalação técnica
