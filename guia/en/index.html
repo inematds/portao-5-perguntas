@@ -484,6 +484,29 @@
 </div>
 </div></section>
 
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">How much it costs</p>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and kit are free. Local mode runs on your computer, with no key and no usage fees. You only pay if you want extras: the AI uses the subscription you already have, and the Google check requires a key and may charge per use. Check the pricing on the official site.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Optional. Reads the kit, explains the pauses, creates test cases, and gives a second opinion through Claude Code. All of this counts against your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The local rules, the 24-case scorecard, the tests, and the practice run in the browser all run on your computer, without using any AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>Google, only if you choose this option and have a key. May charge per use. Without the key, no calls are sent.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Ask your AI to read and explain the kit (optional)</td><td data-l="Who does it">🧠 AI from your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Check an action with the local rules</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Measure the local scorecard with the 24 made-up cases</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Practice on a test page in the browser (optional)</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Ask your AI to create a new test case (optional)</td><td data-l="Who does it">🧠 AI from your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Ask Claude for a second opinion (optional)</td><td data-l="Who does it">🧠 Claude Code through your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model"><code>CLAUDE_MODELO</code></td></tr>
+<tr><td data-l="Step">Ask Google for a second opinion (optional)</td><td data-l="Who does it">🔌 Google API</td><td data-l="What it uses">may charge per use</td><td data-l="Where to change the model"><code>GOOGLE_MODELO</code></td></tr>
+<tr><td data-l="Step">Read the reason and decide what to do with the pause</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+</table></div>
+<p class="cu-n">The two second-opinion models are set in the <code>portao/decisores.py</code> file; when measuring with AI or the API, each case is one call, so start with <code>--limite 4</code>.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
 <p class="kicker">Using the kit locally</p>
 <h2>What you need for a practice run</h2>

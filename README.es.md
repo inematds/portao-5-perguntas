@@ -16,6 +16,14 @@ El filtro de las 5 preguntas es un kit para evaluar la siguiente acción de un a
 
 > Lee el repositorio inematds/portao-5-perguntas. Explica las cinco preguntas, propón una prueba en modo local y muéstrame los resultados. Usa solo casos ficticios en la prueba y explica el motivo de cada pausa. Pide mi aprobación antes de instalar o cambiar algo.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. El modo local funciona en tu computadora, sin clave y sin cobro por uso. Solo paga quien quiera extras: la IA usa la suscripción que ya tienes, y la consulta a Google pide una clave y puede cobrar por uso. Revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Opcional. Lee el kit, explica las pausas, crea casos de prueba y da una segunda opinión mediante Claude Code. Todo eso consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** Las reglas locales, el marcador de los 24 casos, las pruebas y el ensayo en el navegador funcionan en tu computadora, sin gastar IA.
+- **🔌 Servicio externo:** Google, solo si eliges esa opción y tienes una clave. Puede cobrar por uso. Sin la clave, no se envía ninguna llamada.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a ver por qué tu agente debe seguir, preguntar o detenerse antes de hacer clic, con el motivo de cada decisión. Para eso, recibes lo siguiente:

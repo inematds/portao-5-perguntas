@@ -16,6 +16,14 @@ The Five-Question Gate is a kit for evaluating an agent’s next action before i
 
 > Read the inematds/portao-5-perguntas repository. Explain the five questions, propose a local trial, and show me the scorecard. Use only fictional cases in the trial and explain why each action was paused. Ask for my approval before installing or changing anything.
 
+## How much it costs
+
+The guide and kit are free. Local mode runs on your computer, with no key and no usage fees. You only pay if you want extras: the AI uses the subscription you already have, and the Google check requires a key and may charge per use. Check the pricing on the official site.
+
+- **🧠 AI:** Optional. Reads the kit, explains the pauses, creates test cases, and gives a second opinion through Claude Code. All of this counts against your plan's limit.
+- **⚙️ Software, no AI:** The local rules, the 24-case scorecard, the tests, and the practice run in the browser all run on your computer, without using any AI.
+- **🔌 External service:** Google, only if you choose this option and have a key. May charge per use. Without the key, no calls are sent.
+
 ## What’s in the kit
 
 This kit helps you see why your agent should proceed, ask, or stop before it clicks, with the reason behind each decision. Here’s what you get:

@@ -16,6 +16,14 @@ O Portão das 5 perguntas é um kit para avaliar a próxima ação de um agente,
 
 > Leia o repositório inematds/portao-5-perguntas. Explique as cinco perguntas, proponha um ensaio em modo local e me mostre o placar. Use somente casos fictícios no ensaio e apresente o motivo de cada pausa. Peça meu sim antes de instalar ou alterar algo.
 
+## Quanto custa
+
+O guia e o kit são gratuitos. O modo local roda no seu computador, sem chave e sem cobrança por uso. Só paga quem quiser extras: a IA usa a assinatura que você já tem, e a consulta ao Google pede uma chave e pode cobrar por uso. Confira o preço no site oficial.
+
+- **🧠 IA:** Opcional. Lê o kit, explica as pausas, cria casos de teste e dá uma segunda opinião pelo Claude Code. Tudo isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** As regras locais, o placar dos 24 casos, os testes e o ensaio no navegador rodam no seu computador, sem gastar IA.
+- **🔌 Serviço externo:** Google, só se você escolher essa opção e tiver uma chave. Pode cobrar por uso. Sem a chave, nenhuma chamada é enviada.
+
 ## O que vem no kit
 
 Este kit serve para você ver por que seu agente deve seguir, perguntar ou parar antes do clique, com o motivo de cada decisão. Para isso, você recebe:
